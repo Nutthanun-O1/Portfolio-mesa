@@ -16,7 +16,7 @@ export default function AboutSection() {
 
         {/* Bento Grid Content */}
         <div className="grid gap-8 lg:grid-cols-12">
-          
+
           {/* Objective & Introduction (Spans 7 columns on large screens) */}
           <div className="lg:col-span-7 flex flex-col justify-between card bg-base-100 border border-base-content/10 shadow-sm p-8 space-y-6">
             <div className="space-y-4">
@@ -28,13 +28,13 @@ export default function AboutSection() {
                 Aspiring Quality Control (QC) Intern
               </h3>
               <p className="text-base-content/80 leading-relaxed text-justify">
-                Currently an Applied Chemistry-Biology undergraduate student, I am seeking a Quality Control (QC) internship at **Chotiwat Manufacturing** from **November 2026 to March 2027**. 
+                Currently an Applied Chemistry-Biology undergraduate student, I am seeking a Quality Control (QC) internship from **November 2026 to March 2027**.
               </p>
               <p className="text-base-content/80 leading-relaxed text-justify">
                 Backed by hands-on clinical laboratory experience at the Department of Pathology, Songklanagarind Hospital, I excel in operating specialized analysis equipment (like Atomic Absorption Spectroscopy for heavy metals) and automated analyzers. I aim to apply rigorous chemical, microbiological, and safety standards to support and elevate your QC team's operations.
               </p>
             </div>
-            
+
             {/* Quick Lab Focus Badges */}
             <div className="border-t border-base-content/10 pt-6 mt-4">
               <span className="text-sm font-semibold text-base-content/70 block mb-3">Key Laboratory Focus Area:</span>
@@ -49,7 +49,7 @@ export default function AboutSection() {
 
           {/* Education & Academic Stats (Spans 5 columns on large screens) */}
           <div className="lg:col-span-5 grid gap-6">
-            
+
             {/* Education Card */}
             <div className="card bg-base-100 border border-base-content/10 shadow-sm p-6 space-y-4">
               <div className="flex items-center gap-2 text-secondary font-bold">
